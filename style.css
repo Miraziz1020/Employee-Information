@@ -1,0 +1,42 @@
+td {
+    padding: 30px;
+}
+
+th {
+    padding: 10px;
+}
+
+caption {
+    padding: 7px;
+    background-color: aqua;
+}
+
+th,td {
+    border: 1px solid black;
+}
+
+table {
+    border-collapse: collapse;
+    width: 936px;
+}
+
+th {
+    background-color: yellow;
+}
+
+td {
+    background-color: red;
+}
+
+.id {
+    background-color: white;
+}
+
+.Money {
+    background-color:green;
+    color: white;
+}
+
+.td {
+    color: white;
+}
